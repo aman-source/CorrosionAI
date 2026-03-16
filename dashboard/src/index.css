@@ -1,0 +1,25 @@
+/* src/index.css */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:       #0a0f1a;
+  --surface:  #111827;
+  --border:   #1f2937;
+  --text:     #f1f5f9;
+  --muted:    #64748b;
+  --safe:     #22c55e;
+  --watch:    #eab308;
+  --warning:  #f97316;
+  --critical: #ef4444;
+  --accent:   #3b82f6;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 13px;
+  overflow: hidden;
+}
+
+svg text { font-family: inherit; }
